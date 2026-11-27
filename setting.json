@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\rdond\\OneDrive\\Desktop\\New folder\\LinearLab_MVP\\LinearLab\\backend\\venv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": [
+        "./backend"
+    ]
+}
